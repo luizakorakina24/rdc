@@ -1,0 +1,81 @@
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background: linear-gradient(145deg, #eef7ff 0%, #ffffff 100%); color: #003366; line-height: 1.45; scroll-behavior: smooth; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 28px; }
+        .ticker-wrap { background: linear-gradient(95deg, #0066cc, #00a3ff); overflow: hidden; white-space: nowrap; padding: 14px 0; }
+        .ticker { display: inline-block; animation: tickerScroll 25s linear infinite; font-weight: 600; font-size: 16px; color: white; }
+        .ticker-item { display: inline-block; padding: 0 36px; }
+        .ticker-item i { margin-right: 8px; }
+        .ticker-link { display: inline-block; padding: 0 36px; color: white; text-decoration: none; font-weight: 800; cursor: pointer; }
+        @keyframes tickerScroll { 0% { transform: translateX(0%); } 100% { transform: translateX(-50%); } }
+        .header { background: rgba(255,255,255,0.96); backdrop-filter: blur(8px); border-bottom: 1px solid #cce2ff; position: sticky; top: 0; z-index: 100; }
+        .header-top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 20px 0 12px; gap: 20px; }
+        .logo-area { display: flex; align-items: center; gap: 20px; }
+        .header-logo-img { height: 60px; width: auto; max-width: 220px; object-fit: contain; background: #f0f6fe; border-radius: 12px; padding: 4px; }
+        .company-title { font-size: 18px; font-weight: 700; color: #003a70; border-left: 3px solid #0088ff; padding-left: 16px; }
+        .company-title span { font-size: 14px; font-weight: 500; color: #1f6fb0; display: block; }
+        .hotline { background: linear-gradient(125deg, #e6f2fc, #d4eaff); padding: 8px 28px; border-radius: 60px; font-weight: 700; color: #0052a3; }
+        .burger-btn { display: none; background: none; border: none; font-size: 28px; color: #0066cc; cursor: pointer; }
+        .nav-menu { background: linear-gradient(105deg, #0055aa, #0088ff); border-radius: 60px; margin: 8px 0 12px; padding: 6px 20px; overflow-x: auto; }
+        .nav-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px; list-style: none; padding: 8px 0; }
+        .nav-list a { text-decoration: none; font-weight: 700; font-size: 16px; color: white; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+        .nav-list a i { margin-right: 4px; }
+        .nav-list a:hover, .nav-list a.active { border-bottom: 2px solid white; padding-bottom: 4px; }
+        .hero { background: linear-gradient(115deg, #e3f2fe 0%, #ffffff 80%); padding: 60px 0 70px; border-radius: 0 0 48px 48px; }
+        .hero-grid { display: flex; flex-wrap: wrap; gap: 48px; }
+        .hero-content { flex: 1.2; }
+        .hero-badge { background: linear-gradient(95deg, rgba(0,153,255,0.15), rgba(0,102,204,0.08)); display: inline-block; padding: 8px 22px; border-radius: 40px; color: #0066cc; font-weight: 800; font-size: 14px; margin-bottom: 20px; }
+        .hero-title { font-size: 42px; font-weight: 800; color: #00264d; margin-bottom: 28px; }
+        .hero-title span { color: #0088ff; border-bottom: 4px solid #66b5ff; }
+        .region-list { background: white; padding: 20px 28px; border-radius: 28px; box-shadow: 0 20px 35px -12px rgba(0,100,200,0.25); border: 1px solid #bddcff; }
+        .btn { display: inline-block; background: linear-gradient(105deg, #0066cc, #0095ff); color: white; font-weight: 700; font-size: 18px; padding: 16px 42px; border-radius: 60px; text-decoration: none; cursor: pointer; box-shadow: 0 8px 18px rgba(0,120,255,0.4); }
+        .btn:hover { transform: translateY(-3px); }
+        .fade-up { opacity: 0; transform: translateY(36px); transition: all 0.7s ease; }
+        .fade-up.visible { opacity: 1; transform: translateY(0); }
+        .page { display: none; padding: 85px 0; border-bottom: 1px solid #cce5ff; }
+        .page.active-page { display: block; }
+        .section-title { font-size: 36px; font-weight: 800; color: #003a70; margin-bottom: 24px; }
+        .badge-blue { background: linear-gradient(95deg, #d9ebff, #ecf5ff); color: #0070dd; padding: 8px 20px; border-radius: 60px; font-size: 14px; font-weight: 800; display: inline-flex; align-items: center; gap: 8px; margin-bottom: 24px; border: 1px solid #b9d6ff; }
+        
+        .info-block { background: white; border-radius: 32px; padding: 40px; margin-bottom: 40px; box-shadow: 0 12px 28px rgba(0,100,200,0.08); border: 1px solid #cae2ff; }
+        .info-block h3 { font-size: 28px; color: #0055aa; margin-bottom: 20px; }
+        .info-block p { font-size: 18px; line-height: 1.6; color: #1f6392; margin-bottom: 16px; }
+        .price-table { width: 100%; border-collapse: collapse; background: #f8fcff; border-radius: 24px; overflow: hidden; }
+        .price-table th, .price-table td { padding: 16px 20px; text-align: left; border-bottom: 1px solid #cce5ff; }
+        .price-table th { background: #0066cc; color: white; font-weight: 700; }
+        .price-table tr:last-child td { border-bottom: none; }
+        .list-styled { list-style: none; padding: 0; }
+        .list-styled li { padding: 12px 0; border-bottom: 1px solid #e0efff; display: flex; align-items: center; gap: 12px; }
+        .list-styled li i { width: 28px; color: #0088ff; font-size: 18px; }
+        .contact-row { display: flex; flex-wrap: wrap; gap: 30px; margin-top: 30px; }
+        .contact-card { flex: 1; min-width: 250px; background: white; border-radius: 28px; padding: 28px; border: 1px solid #cae2ff; }
+        .contact-card i { font-size: 32px; color: #0088ff; margin-bottom: 16px; }
+        .contact-card h4 { font-size: 20px; margin-bottom: 12px; color: #003a70; }
+        .timer-block { background: linear-gradient(135deg, #0066cc, #0095ff); color: white; border-radius: 32px; padding: 40px; text-align: center; }
+        .timer-digits { font-size: 48px; font-weight: 800; letter-spacing: 4px; margin: 20px 0; }
+        .two-columns { display: flex; flex-wrap: wrap; gap: 40px; }
+        .two-columns > div { flex: 1; min-width: 280px; }
+        
+        .support-form { background: white; border-radius: 36px; padding: 44px; box-shadow: 0 18px 36px rgba(0,85,200,0.15); border: 1px solid #cce5ff; }
+        .form-group { margin-bottom: 24px; }
+        .form-group label { font-weight: 700; font-size: 18px; display: block; margin-bottom: 8px; }
+        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 14px 20px; border: 1px solid #bddcff; border-radius: 60px; font-size: 16px; font-family: 'Montserrat'; }
+        .checkbox-group { display: flex; align-items: center; gap: 12px; margin: 20px 0; }
+        .captcha-placeholder { background: #eef4fc; border-radius: 60px; padding: 14px 24px; display: flex; justify-content: space-between; margin: 20px 0; }
+        .captcha-btn { background: white; border: 1px solid #3399ff; padding: 8px 26px; border-radius: 40px; cursor: pointer; }
+        .captcha-btn.active { background: #0088ff; color: white; }
+        
+        .footer { background: linear-gradient(100deg, #00284d, #003d6b); color: #cbe6ff; padding: 60px 0 36px; }
+        .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 44px; margin-bottom: 52px; }
+        .footer-copyright { border-top: 1px solid #1a6ebb; padding-top: 30px; text-align: center; font-size: 14px; }
+        
+        @media (max-width: 860px) {
+            .burger-btn { display: block; }
+            .nav-menu { position: fixed; top: 0; right: -320px; width: 280px; height: 100vh; background: linear-gradient(145deg, #0055aa, #0080ee); border-radius: 0; padding: 100px 20px 30px; transition: right 0.3s; z-index: 1000; }
+            .nav-menu.active { right: 0; }
+            .nav-list { flex-direction: column; gap: 16px; }
+            .nav-list a { background: rgba(255,255,255,0.15); padding: 12px 16px; border-radius: 40px; }
+            .menu-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.4); z-index: 999; }
+            .menu-overlay.active { display: block; }
+            .hero-title { font-size: 32px; }
+            .section-title { font-size: 28px; }
+        }
